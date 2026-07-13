@@ -12,7 +12,6 @@ This project demonstrates the power of Artificial Intelligence and Computer Visi
 
 * ✋ Real-time hand tracking using a webcam
 * 🖊️ Draw by moving your index finger in the air
-* 🎨 Multiple color selection
 * 🧽 Eraser mode to remove drawings
 * ⚡ Smooth and responsive drawing experience
 * 📷 No external hardware required
